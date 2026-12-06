@@ -1,0 +1,10 @@
+body{margin:0;background:#14102a;color:#e8e6f5;font:17px/1.55 -apple-system,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 60px}
+h1{color:#7ff;font-size:32px;margin:8px 0 4px}
+h1.logo{font-size:44px;letter-spacing:2px;background:linear-gradient(90deg,#4aa8ff,#4dffb8);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{color:#fd4;font-size:20px;margin-top:28px}
+a{color:#7ff}
+.tag{font-size:19px;color:#fff}
+.muted{color:#a9a4c8;font-size:14px}
+.crumb{margin:0;font-size:14px}
+li{margin:6px 0}
